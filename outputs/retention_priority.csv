@@ -1,0 +1,16 @@
+priority_rank,subscriber_id,churn_probability,predicted_next_recharge_inr,revenue_at_risk_inr,actual_churned,business_reason
+1,TP00798,0.8176170892177579,974.3918546317987,796.6794319415438,1,High churn probability of 81.8% puts an estimated INR 974.39 of next-cycle recharge at risk.
+2,TP02346,0.7270234418695507,1013.2577318028407,736.6621236762353,1,High churn probability of 72.7% puts an estimated INR 1013.26 of next-cycle recharge at risk.
+3,TP02228,0.5827732642772397,1189.9639453264117,693.4791727900958,1,High churn probability of 58.3% puts an estimated INR 1189.96 of next-cycle recharge at risk.
+4,TP00923,0.5319021640252956,1297.8318574505884,690.3195735189369,1,High churn probability of 53.2% puts an estimated INR 1297.83 of next-cycle recharge at risk.
+5,TP00986,0.7045505208116112,905.1392264793312,637.7163134230317,1,High churn probability of 70.5% puts an estimated INR 905.14 of next-cycle recharge at risk.
+6,TP00453,0.5758057330981423,1030.47813859931,593.3552200377848,1,High churn probability of 57.6% puts an estimated INR 1030.48 of next-cycle recharge at risk.
+7,TP00061,0.6886857404439438,861.1322324643809,593.0494891348785,1,High churn probability of 68.9% puts an estimated INR 861.13 of next-cycle recharge at risk.
+8,TP01620,0.6532756946853793,890.9880226290853,582.0608194393682,1,High churn probability of 65.3% puts an estimated INR 890.99 of next-cycle recharge at risk.
+9,TP00188,0.6572269540679712,779.1819775963243,512.0993978002904,1,High churn probability of 65.7% puts an estimated INR 779.18 of next-cycle recharge at risk.
+10,TP02317,0.4428777676250501,1116.9434868721917,494.6694380292957,1,High churn probability of 44.3% puts an estimated INR 1116.94 of next-cycle recharge at risk.
+11,TP01548,0.3662428288558885,1318.0175283569042,482.7144680670788,0,High churn probability of 36.6% puts an estimated INR 1318.02 of next-cycle recharge at risk.
+12,TP01015,0.402136538405264,1196.7602816275937,481.2610369546294,0,High churn probability of 40.2% puts an estimated INR 1196.76 of next-cycle recharge at risk.
+13,TP00834,0.6512898315534867,727.4089168051934,473.7540308965586,1,High churn probability of 65.1% puts an estimated INR 727.41 of next-cycle recharge at risk.
+14,TP02113,0.7454170622256917,629.792480550809,469.45806066401514,1,High churn probability of 74.5% puts an estimated INR 629.79 of next-cycle recharge at risk.
+15,TP00447,0.4434854458592341,1052.1380108138567,466.6078948312309,0,High churn probability of 44.3% puts an estimated INR 1052.14 of next-cycle recharge at risk.

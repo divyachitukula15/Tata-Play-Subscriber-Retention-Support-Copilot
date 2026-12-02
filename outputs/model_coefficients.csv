@@ -1,0 +1,19 @@
+model,feature,coefficient
+Linear Regression,monthly_recharge_inr,269.8948815534585
+Linear Regression,tenure_months,-0.009230605670122571
+Linear Regression,hours_watched_per_week,-5.28118938845561
+Linear Regression,hd_hours_per_week,33.84856868210265
+Linear Regression,sports_hours_per_week,25.104870089477036
+Linear Regression,channels_watched,1.0633271932864101
+Ridge,monthly_recharge_inr,266.0369287438223
+Ridge,tenure_months,-0.07094228865903573
+Ridge,hours_watched_per_week,3.485343262158333
+Ridge,hd_hours_per_week,28.77619637605528
+Ridge,sports_hours_per_week,23.91345859636121
+Ridge,channels_watched,1.2460977319882909
+Lasso,monthly_recharge_inr,269.0944238383776
+Lasso,tenure_months,0.0
+Lasso,hours_watched_per_week,0.0
+Lasso,hd_hours_per_week,30.733675016904098
+Lasso,sports_hours_per_week,23.496113314915572
+Lasso,channels_watched,0.0

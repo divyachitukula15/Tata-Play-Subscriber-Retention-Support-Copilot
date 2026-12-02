@@ -1,0 +1,4 @@
+model,alpha,test_r2,test_mae
+Linear Regression,Not applicable,0.993,20.11
+Ridge,10.0,0.9932,19.88
+Lasso,1.0,0.9931,19.99

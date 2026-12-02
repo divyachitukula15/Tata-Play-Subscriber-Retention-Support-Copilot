@@ -21,7 +21,7 @@ SELECT
     s.subscriber_id,
     s.city,
     s.plan_id,
-    s.monthly_recharge_inr
+    s.monthly_recharge_inr,
     s.tenure_months
 FROM subscribers s
 LEFT JOIN recharges r
